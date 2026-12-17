@@ -5,153 +5,136 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Personal Career Plan | Nurul Natasha Najwa</title>
 <style>
-:root{--purple:#7656a8;--deep:#49336d;--lav:#eee7f8;--pale:#faf8fd;--pink:#f5eaf4;--ink:#342d40;--muted:#716a7d;--white:#fff}
+:root{--lav:#eee8ff;--lav2:#d9cafa;--purple:#6941a5;--deep:#38245d;--ink:#342d40;--muted:#716a7d;--white:#fff;--line:#e8e1f2}
 *{box-sizing:border-box;scroll-behavior:smooth}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--pale);color:var(--ink);line-height:1.7}
-header{position:sticky;top:0;z-index:10;background:rgba(250,248,253,.94);backdrop-filter:blur(10px);border-bottom:1px solid #e8dff2}
-nav{max-width:1100px;margin:auto;padding:13px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#faf8ff;color:var(--ink);line-height:1.7}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{max-width:1120px;margin:auto;padding:13px 22px;display:flex;justify-content:space-between;align-items:center;gap:18px}
 .brand{font-weight:800;color:var(--deep);letter-spacing:.3px}
-nav ul{display:flex;gap:16px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
-nav a{color:var(--deep);text-decoration:none;font-size:.88rem;font-weight:600}
-nav a:hover{color:#a17bc9}
-.hero{background:linear-gradient(135deg,#e9def6,#f8edf7 60%,#fdfaff);padding:86px 22px 78px}
-.hero-inner{max-width:1050px;margin:auto;display:grid;grid-template-columns:1.5fr .8fr;align-items:center;gap:40px}
+nav .links{display:flex;gap:17px;flex-wrap:wrap}
+nav a{font-size:.88rem;color:var(--muted);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--purple)}
+main{max-width:1050px;margin:auto;padding:30px 22px 70px}
+.hero{background:linear-gradient(130deg,#eee8ff,#f9f5ff 65%,#e1d4fb);border:1px solid #e3d8f7;border-radius:28px;padding:55px 7%;display:grid;grid-template-columns:1.5fr .8fr;align-items:center;gap:30px;min-height:390px}
 .eyebrow{color:var(--purple);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}
-h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.08;color:var(--deep);margin:12px 0}
-.hero p{max-width:650px;color:#62566e;font-size:1.08rem}
-.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
-.btn{display:inline-block;padding:11px 19px;border-radius:30px;text-decoration:none;font-weight:700;font-size:.9rem}
-.btn.primary{background:var(--purple);color:white}
-.btn.secondary{border:1px solid var(--purple);color:var(--deep);background:#ffffff80}
-.profile-placeholder{width:220px;height:260px;border-radius:28px;background:#fff9; border:2px dashed #bda8d6;display:flex;align-items:center;justify-content:center;text-align:center;color:#806b9b;padding:25px;margin:auto;box-shadow:0 15px 40px #5e47701a}
-main{max-width:1000px;margin:auto;padding:20px 22px 70px}
-section{padding:58px 0 15px;scroll-margin-top:80px}
-.section-label{font-size:.76rem;text-transform:uppercase;letter-spacing:2px;color:#9475b7;font-weight:800}
-h2{color:var(--deep);font-size:2rem;line-height:1.2;margin:7px 0 20px}
+h1{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.12;color:var(--deep);margin:12px 0}
+.hero p{max-width:620px;color:#5f566d}
+.portrait{width:220px;height:220px;object-fit:cover;object-position:center 25%;border-radius:50%;border:8px solid white;box-shadow:0 12px 35px #5c438326;justify-self:center}
+.btn{display:inline-block;background:var(--purple);color:white;text-decoration:none;padding:11px 19px;border-radius:999px;font-weight:700;margin:9px 8px 0 0}
+.btn.secondary{background:white;color:var(--purple);border:1px solid var(--lav2)}
+section{padding:45px 0 8px;scroll-margin-top:80px}
+.section-kicker{color:var(--purple);font-size:.75rem;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}
+h2{font-size:2rem;color:var(--deep);margin:5px 0 18px}
 h3{color:var(--deep);margin:0 0 8px}
-p{margin:0 0 14px}
-.card{background:white;border:1px solid #eee7f5;border-radius:20px;padding:25px;box-shadow:0 10px 28px #57416d0b;margin:15px 0}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.pill{display:inline-block;background:var(--lav);color:var(--deep);border-radius:20px;padding:5px 11px;margin:4px 5px 4px 0;font-size:.82rem;font-weight:700}
-ul{padding-left:22px;margin-top:8px}
-li{margin:5px 0}
-.goal{border-left:4px solid #b69ad4;padding:4px 0 4px 17px;margin:18px 0}
-.timeline{border-left:2px solid #d8c8e9;margin-left:8px;padding-left:22px}
-.timeline article{position:relative;margin:0 0 22px}
-.timeline article:before{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--purple);left:-29px;top:8px}
-footer{text-align:center;background:#eee7f8;color:var(--deep);padding:28px 20px;font-size:.9rem}
-.small{font-size:.9rem;color:var(--muted)}
-.resume-box{border:2px dashed #cbb9dd;border-radius:18px;padding:25px;text-align:center;background:#fcfaff}
-@media(max-width:760px){nav{align-items:flex-start;flex-direction:column}nav ul{gap:10px}.hero-inner{grid-template-columns:1fr}.profile-placeholder{width:170px;height:190px}.grid{grid-template-columns:1fr}.hero{padding-top:55px}}
+p{margin:8px 0 13px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 7px 22px #49316b0a}
+.card p:last-child{margin-bottom:0}
+ul{padding-left:20px;margin:8px 0}
+li{margin:6px 0}
+.tag{display:inline-block;background:var(--lav);color:var(--deep);padding:5px 10px;border-radius:30px;font-size:.82rem;font-weight:700;margin:4px 4px 0 0}
+.timeline{border-left:3px solid var(--lav2);padding-left:20px;margin-left:7px}
+.timeline .card{margin:0 0 15px}
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:white;border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--lav);color:var(--deep)}
+.resume-frame{width:100%;height:760px;border:1px solid var(--line);border-radius:16px;background:white}
+footer{text-align:center;padding:28px;color:var(--muted);font-size:.9rem}
+.note{font-size:.88rem;color:var(--muted)}
+@media(max-width:760px){nav{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;text-align:center;padding:38px 24px}.portrait{grid-row:1;width:175px;height:175px}.grid{grid-template-columns:1fr}.resume-frame{height:560px}}
 </style>
 </head>
 <body>
-<header>
-<nav>
-<div class="brand">✿ NURUL NATASHA NAJWA</div>
-<ul>
-<li><a href="#about">About</a></li><li><a href="#goals">Goals</a></li><li><a href="#theory">Theory</a></li><li><a href="#action">Action Plan</a></li><li><a href="#challenges">Challenges</a></li><li><a href="#reflection">Reflection</a></li><li><a href="#resume">Resume</a></li>
-</ul>
-</nav>
-</header>
-
-<div class="hero" id="home">
-<div class="hero-inner">
-<div>
-<div class="eyebrow">My Personal Career Plan</div>
-<h1>Building a Career<br>with Purpose.</h1>
-<p>Hello! I am <strong>Nurul Natasha Najwa Binti Abdullah</strong>, a Bachelor of Public Management with Honours student at Universiti Utara Malaysia. This website shares my self-assessment, career goals, career development plan and reflection as I prepare for my future career.</p>
-<div class="hero-buttons"><a class="btn primary" href="#about">Explore My Plan</a><a class="btn secondary" href="#resume">View My Resume</a></div>
+<header><nav>
+<div class="brand">NATASHA NAJWA</div>
+<div class="links">
+<a href="#about">About</a><a href="#goals">Career Goals</a><a href="#theory">Theory</a><a href="#action">Action Plan</a><a href="#challenges">Challenges</a><a href="#reflection">Reflection</a><a href="#resume">Resume</a>
 </div>
-<div class="profile-placeholder">Your formal<br>profile photo<br>will be added here 💜</div>
-</div>
-</div>
-
+</nav></header>
 <main>
+<div class="hero" id="home">
+<div>
+<div class="eyebrow">Personal Career Plan & Reflection</div>
+<h1>Building My Future in Public Management</h1>
+<p>Hello! I am <strong>Nurul Natasha Najwa Binti Abdullah</strong>, a Bachelor of Public Management student at Universiti Utara Malaysia. This website presents my self-assessment, career goals, career development plan and personal reflection.</p>
+<a class="btn" href="#about">Explore My Career Plan</a>
+<a class="btn secondary" href="#resume">View My Resume</a>
+</div>
+<img class="portrait" src="profile-photo.png" alt="Formal portrait of Nurul Natasha Najwa">
+</div>
+
 <section id="about">
-<div class="section-label">01 · Knowing myself</div><h2>Self-Assessment</h2>
-<div class="card">
-<h3>Personal Profile</h3>
-<p>I am currently pursuing a Bachelor of Public Management with Honours at Universiti Utara Malaysia. Through my studies and experiences, I have become more aware of my interests, abilities and personal values. I enjoy learning about how organisations work, how public services are delivered and how decisions can affect communities. These interests have encouraged me to explore a future career related to public administration and management.</p>
-<p>I consider myself a motivated and responsible person who is willing to learn, adapt to new environments and take on new challenges. I value completing tasks properly and maintaining a positive attitude when working with others. I am also aware that career development requires continuous improvement, not only academic knowledge.</p>
-</div>
+<div class="section-kicker">01 / Self-assessment</div><h2>Knowing Myself</h2>
 <div class="grid">
-<div class="card"><h3>Interests</h3><ul><li>Public service and community development.</li><li>Understanding social issues and public policies.</li><li>Organising activities and coordinating tasks.</li><li>Communicating and working with different people.</li></ul></div>
-<div class="card"><h3>Skills</h3><p><span class="pill">Communication</span><span class="pill">Teamwork</span><span class="pill">Leadership</span><span class="pill">Time Management</span><span class="pill">Project Management</span><span class="pill">Public Relations</span><span class="pill">Critical Thinking</span><span class="pill">Digital Marketing</span></p><p class="small">These skills have been developed through academic activities, group assignments and work experience. I aim to strengthen them through further practice.</p></div>
-<div class="card"><h3>Personal Values</h3><ul><li><strong>Responsibility:</strong> I try to complete assigned tasks and fulfil my commitments.</li><li><strong>Integrity:</strong> I believe in being honest, fair and trustworthy.</li><li><strong>Respect:</strong> I value different opinions and treat people politely.</li><li><strong>Continuous learning:</strong> I am open to feedback and new knowledge.</li><li><strong>Service:</strong> I want my work to contribute positively to people and society.</li></ul></div>
-<div class="card"><h3>Areas to Improve</h3><p>I want to become more confident when speaking in formal situations, improve my decision-making and strengthen my ability to manage pressure. I also need to practise being assertive when sharing ideas or handling disagreements. I can improve these areas by participating actively in discussions, asking for feedback and reflecting on my performance.</p></div>
+<div class="card"><h3>My Interests</h3><p>I am interested in public service, administration, communication and activities that involve working with people. I would like to understand how public organisations operate and how effective management can improve services for the community.</p></div>
+<div class="card"><h3>My Skills</h3><p>My current strengths include communication, teamwork, time management, leadership, project management, public relations, critical thinking and digital marketing. My work experiences have also helped me practise customer service and working responsibly.</p></div>
+<div class="card"><h3>My Values</h3><p>I value responsibility, honesty, respect, continuous learning and cooperation. I believe that these values are important in public management because public officers should act professionally and serve people fairly.</p></div>
+<div class="card"><h3>Areas to Improve</h3><p>I want to strengthen my confidence in formal communication, analytical and decision-making skills, knowledge of public policies, and ability to use digital tools for administrative work.</p></div>
 </div>
+<p class="note">This self-assessment is a starting point. I will continue reviewing my interests, skills and values as I gain more academic and work experience.</p>
 </section>
 
 <section id="goals">
-<div class="section-label">02 · Where I want to go</div><h2>Career Goal Setting</h2>
-<div class="card">
-<p>My career direction is to build a professional career in public administration or a related management field. I am interested in work that involves supporting organisational operations, coordinating programmes, communicating with stakeholders and contributing to effective public service delivery. My goals are divided into short-term and long-term plans so that I can measure my progress.</p>
-<div class="goal"><h3>Short-Term Goals (1–3 Years)</h3><ul><li>Complete my Bachelor of Public Management with Honours and maintain consistent academic performance.</li><li>Improve my communication, writing, presentation and digital skills through coursework and extracurricular activities.</li><li>Attend career talks, workshops and training related to administration, leadership and public service.</li><li>Gain practical experience through internship placement, volunteering or part-time work.</li><li>Prepare a professional resume, LinkedIn profile and portfolio that clearly present my skills and achievements.</li></ul></div>
-<div class="goal"><h3>Long-Term Goals (5–10 Years)</h3><ul><li>Secure a suitable position in public administration, a government-related organisation or another organisation where I can apply my management knowledge.</li><li>Develop strong professional expertise in administration, programme coordination, policy support or organisational management.</li><li>Take on greater responsibilities and work towards a supervisory or management role based on my performance and experience.</li><li>Continue professional development through relevant courses, certifications and further learning.</li><li>Contribute to efficient, ethical and people-centred services.</li></ul></div>
+<div class="section-kicker">02 / Career goal setting</div><h2>Where I Want to Go</h2>
+<div class="grid">
+<div class="card"><h3>Short-term goals (1–3 years)</h3><ul><li>Complete my Bachelor of Public Management with consistent academic performance.</li><li>Improve my communication, leadership, research and digital skills.</li><li>Join university activities, projects or volunteering that develop teamwork and public-service experience.</li><li>Seek internship opportunities in a government agency, local authority or public-sector-related organisation.</li></ul></div>
+<div class="card"><h3>Long-term goals (5–10 years)</h3><ul><li>Build a career in public administration or a related field.</li><li>Gain practical experience in administrative operations, programme coordination or policy implementation.</li><li>Develop the knowledge and professional qualities needed to take on greater responsibilities.</li><li>Contribute to efficient, transparent and citizen-focused public services.</li></ul></div>
 </div>
 </section>
 
 <section id="theory">
-<div class="section-label">03 · Connecting theory to my future</div><h2>Application of Career Development Theory</h2>
+<div class="section-kicker">03 / Application of career theory</div><h2>Super’s Life-Span, Life-Space Theory</h2>
 <div class="card">
-<h3>Super’s Life-Span, Life-Space Theory</h3>
-<p>Super’s career development theory explains that career choice and development take place throughout a person’s life. People develop their career identity over time through different life stages, experiences and roles. The theory highlights the importance of self-concept, which refers to how individuals understand their interests, abilities, values and identity.</p>
-<p>This theory is relevant to my career planning because I am still studying and exploring the type of work that matches my strengths and interests. At this stage, I am developing my self-concept through university learning, group assignments, work experiences and involvement in activities. These experiences help me understand the skills I already have and the areas that need improvement.</p>
-<p>Super’s exploration stage is particularly relevant to me. During this stage, individuals explore different career options, gain experience and make decisions about their future direction. My degree in Public Management gives me knowledge about organisations, administration and public-sector issues. At the same time, practical experiences such as internships, volunteering and career programmes can help me understand actual workplace expectations.</p>
-<p>The theory also reminds me that career development is not a one-time decision. My interests and goals may develop as I gain experience. Therefore, I should review my career plan regularly and remain open to opportunities while keeping my main direction in public administration and management.</p>
-<h3>How the theory guides my plan</h3>
-<ul><li><strong>Self-understanding:</strong> Identify my interests, skills and values before choosing a suitable career.</li><li><strong>Career exploration:</strong> Research job roles, attend career events and gain practical experience.</li><li><strong>Career preparation:</strong> Build relevant knowledge, qualifications and workplace skills.</li><li><strong>Career review:</strong> Evaluate my progress and adjust my goals when I gain new experiences.</li></ul>
+<p>Donald Super’s Life-Span, Life-Space Theory explains that career development takes place throughout a person’s life. People develop their career choices through different stages and life roles, while their self-concept, interests and experiences continue to change.</p>
+<h3>How the theory relates to me</h3>
+<p>As a university student, I am exploring career possibilities and developing the knowledge and skills needed for working life. My Public Management studies, university activities and previous customer-service experiences help me understand my strengths and the type of work environment I may enjoy.</p>
+<p>The theory also reminds me that career planning is not a one-time decision. I should review my goals when I gain new experiences, discover new interests or face changes in my personal and professional life.</p>
 </div>
 </section>
 
 <section id="action">
-<div class="section-label">04 · Turning goals into steps</div><h2>Career Action Plan</h2>
-<div class="card">
-<p>To achieve my career goals, I need a realistic action plan that connects my current abilities with the requirements of my intended career field. My plan focuses on education, skills development, practical experience and professional networking.</p>
-<div class="timeline">
-<article><h3>Education and Academic Development</h3><p>I will focus on completing my degree and strengthening my understanding of public management, administration, organisational behaviour and policy-related subjects. I will use assignments and presentations as opportunities to improve research, report writing and analytical skills.</p></article>
-<article><h3>Training and Skills Development</h3><p>I will participate in workshops or short courses that can improve my digital literacy, communication, leadership and administrative skills. I will also practise using common workplace tools such as word processing, spreadsheets, presentation software and online collaboration platforms.</p></article>
-<article><h3>Practical Experience</h3><p>I will seek internship opportunities related to administration, human resources, programme coordination or public service. I will also consider volunteering and university activities because they can help me practise teamwork, problem-solving and communication in real situations.</p></article>
-<article><h3>Networking and Career Preparation</h3><p>I will build professional connections with lecturers, alumni, internship supervisors and people working in fields that interest me. I will update my resume and LinkedIn profile, prepare for interviews and research the qualifications and responsibilities required for suitable entry-level positions.</p></article>
-<article><h3>Monitoring My Progress</h3><p>At the end of each semester, I will review what I have achieved, identify skills that still need improvement and set new targets. I will keep evidence of my training, projects and work experiences so that I can demonstrate my development when applying for jobs.</p></article>
-</div>
-</div>
+<div class="section-kicker">04 / Career action plan</div><h2>Turning Goals into Action</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Area</th><th>Actions</th><th>Expected outcome</th></tr></thead>
+<tbody>
+<tr><td>Education</td><td>Complete my degree, strengthen understanding of public management and maintain a study schedule.</td><td>Relevant academic foundation and qualification.</td></tr>
+<tr><td>Skills and training</td><td>Attend workshops or short courses in communication, leadership, digital applications and data handling.</td><td>Improved technical and interpersonal skills.</td></tr>
+<tr><td>Experience</td><td>Participate in university projects, volunteering and an internship related to administration or public service.</td><td>Practical experience and a better understanding of workplace expectations.</td></tr>
+<tr><td>Career preparation</td><td>Update my resume, prepare for interviews and build professional connections.</td><td>Greater readiness to apply for entry-level opportunities.</td></tr>
+</tbody></table></div>
 </section>
 
 <section id="challenges">
-<div class="section-label">05 · Preparing for obstacles</div><h2>Challenges and Strategies</h2>
+<div class="section-kicker">05 / Challenges and strategies</div><h2>Preparing for Possible Barriers</h2>
 <div class="grid">
-<div class="card"><h3>Competition in the Job Market</h3><p>Many graduates may apply for similar positions, making it challenging to secure a suitable job. A degree alone may not be enough to distinguish me from other applicants.</p><p><strong>My strategy:</strong> I will gain relevant experience, improve my communication and digital skills, participate in training and prepare a clear resume that highlights practical achievements. I will also apply for different suitable opportunities rather than depending on only one job option.</p></div>
-<div class="card"><h3>Limited Work Experience</h3><p>As a student and future graduate, I may have limited experience in a professional office environment. This could make it difficult to understand workplace procedures at first.</p><p><strong>My strategy:</strong> I will make full use of internship placements, volunteering, university projects and part-time work to gain transferable skills. I will ask supervisors for feedback and learn from experienced colleagues.</p></div>
-<div class="card"><h3>Stress and Work-Life Balance</h3><p>Managing work responsibilities, personal commitments and continuous learning may become challenging. Poor time management can affect my performance and wellbeing.</p><p><strong>My strategy:</strong> I will organise tasks according to priority, use a weekly schedule, set realistic deadlines and make time for rest. When necessary, I will communicate early with others and seek support instead of allowing problems to build up.</p></div>
-<div class="card"><h3>Confidence and Communication</h3><p>Formal presentations, interviews and workplace discussions may feel challenging, especially when I need to express a different opinion or respond to criticism.</p><p><strong>My strategy:</strong> I will practise public speaking, prepare before meetings, listen actively and communicate my ideas respectfully. I will treat constructive feedback as a chance to improve rather than as a personal failure.</p></div>
+<div class="card"><h3>Competition for opportunities</h3><p><strong>Challenge:</strong> Many graduates may apply for similar public-sector and administrative positions.</p><p><strong>Strategy:</strong> Build relevant experience, maintain a clear resume, improve interview skills and keep track of suitable vacancies.</p></div>
+<div class="card"><h3>Limited work experience</h3><p><strong>Challenge:</strong> As a student, I may have limited exposure to professional administrative tasks.</p><p><strong>Strategy:</strong> Apply for internships, volunteer in organised programmes and learn from supervisors and experienced staff.</p></div>
+<div class="card"><h3>Time management and work-life balance</h3><p><strong>Challenge:</strong> Managing academic responsibilities, activities and personal commitments can be demanding.</p><p><strong>Strategy:</strong> Set priorities, use a weekly schedule, divide large tasks into smaller steps and allow time for rest.</p></div>
+<div class="card"><h3>Changing workplace expectations</h3><p><strong>Challenge:</strong> Public organisations increasingly require digital skills, adaptability and continuous learning.</p><p><strong>Strategy:</strong> Stay open to learning, practise using relevant digital tools and follow developments in public administration.</p></div>
 </div>
-<div class="card"><h3>Evaluating My Strategies</h3><p>I will evaluate these strategies by checking whether I have completed my training, gained practical experience, improved my confidence and managed my responsibilities effectively. If a strategy does not work, I will identify the reason and make adjustments. This approach will help me remain flexible and responsible for my own career development.</p></div>
 </section>
 
 <section id="reflection">
-<div class="section-label">06 · What I have learned</div><h2>Personal Reflection</h2>
+<div class="section-kicker">06 / Personal reflection</div><h2>What I Have Learned</h2>
 <div class="card">
-<p>This course has helped me understand that career planning is more than choosing a job after graduation. It is a continuous process that begins with knowing myself, setting realistic goals, understanding career development theories and taking action to prepare for the future. Before learning about career planning, I mainly viewed a career as something I would decide after completing my studies. Now, I understand that the decisions and experiences I make as a student can influence my future opportunities.</p>
-<p>Self-assessment has encouraged me to recognise my strengths, interests and values. I have identified communication, teamwork, leadership and time management as skills that can support my career development. At the same time, I realise that I need to improve my confidence in formal communication, decision-making and handling pressure. Recognising these areas is important because it allows me to plan how to improve instead of ignoring my weaknesses.</p>
-<p>Learning about Super’s Life-Span, Life-Space Theory has also changed the way I view career development. I understand that career identity develops through different experiences and stages of life. As a university student, I am still exploring my options and building the knowledge and skills needed for employment. I do not need to have every detail of my future decided immediately, but I should take meaningful steps towards my goals.</p>
-<p>Another important lesson is that career goals must be supported by action. It is not enough to say that I want to work in public administration. I need to complete my education, gain practical experience, improve relevant skills and prepare myself for the recruitment process. I also need to be realistic about challenges such as job competition, limited experience and work-life balance. By preparing strategies in advance, I can respond to these challenges more effectively.</p>
-<p>Overall, this course has made me more responsible for my own career development. I now see career planning as a flexible guide that I can review and improve as I gain new knowledge and experience. My main aim is to build a meaningful career in public administration or a related management field while continuing to learn, act ethically and contribute positively to the organisation and community I serve.</p>
+<p>This course has helped me understand that career planning requires more than choosing a job title. I need to understand myself, identify realistic goals and take consistent steps to prepare for the future. Through self-assessment, I have become more aware of the skills I already have and the areas that I still need to improve.</p>
+<p>Learning about career development theory has also shown me that career choices can develop over time. My current degree and experiences are important foundations, but I should remain flexible and continue learning as my interests and opportunities change.</p>
+<p>Overall, I now see career planning as an ongoing responsibility. I will work towards my goals through education, practical experience and personal development, while staying committed to professionalism, integrity and contributing positively to society.</p>
 </div>
 </section>
 
 <section id="resume">
-<div class="section-label">07 · Professional profile</div><h2>My Resume</h2>
-<div class="resume-box">
-<h3>Resume section coming soon 💜</h3>
-<p>My full resume and formal profile photo will be added here.</p>
-<p class="small">Once the PDF is ready, upload it to this GitHub repository and update the download link in this section.</p>
-<!-- After uploading your PDF to the repository, replace resume.pdf with its exact file name. -->
-<a class="btn primary" href="resume.pdf" download>Download My Resume (PDF)</a>
+<div class="section-kicker">07 / Professional profile</div><h2>My Resume</h2>
+<div class="card">
+<p>My resume summarises my education, skills, languages and work experience. It includes my experience as a Photographer/Photo Sales Assistant at Tanjung Piai and as a Promoter/Sales/Cashier at Kasut You Store.</p>
+<a class="btn" href="resume.pdf" download>Download My Resume (PDF)</a>
+<a class="btn secondary" href="resume.pdf" target="_blank" rel="noopener">Open Resume in New Tab</a>
+<p class="note">If the preview below does not appear on your device, use the download button above.</p>
+<iframe class="resume-frame" src="resume.pdf" title="Resume of Nurul Natasha Najwa"></iframe>
 </div>
 </section>
 </main>
-<footer>Made with 💜 · Personal Career Plan · Nurul Natasha Najwa Binti Abdullah</footer>
+<footer>© 2026 Nurul Natasha Najwa Binti Abdullah · Personal Career Plan</footer>
 </body>
 </html>
